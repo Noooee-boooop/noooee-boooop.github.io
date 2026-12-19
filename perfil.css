@@ -1,0 +1,97 @@
+/* ===== PÁGINA DE PERSONAJE (se carga después de style.css y manda sobre él) ===== */
+
+/* Tarjeta grande: sin borde. Imagen arriba en teléfono. */
+.perfil .perfil-contenido {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
+
+.perfil .perfil-contenido .marco {
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.perfil .perfil-nombre {
+  margin-bottom: 16px;
+}
+
+/* ===== LOS DOS CUADROS, SIEMPRE UNO AL LADO DEL OTRO ===== */
+.perfil .info-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Cada cuadro: alto fijo + scroll interno.
+   Para hacerlos más altos o bajos, cambiá "height". */
+.perfil .info-bloque {
+  display: flex;
+  flex-direction: column;
+  height: 280px;
+  min-width: 0;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.perfil .info-bloque h2 {
+  flex: none;
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Zona que se desliza */
+.perfil .info-scroll {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 10px 12px;
+}
+
+.perfil .info-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.perfil .info-lista li {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--texto-suave, #9aa6bf);
+  overflow-wrap: anywhere;
+}
+
+.perfil .info-lista strong {
+  color: var(--texto, #eef2fa);
+  font-weight: 600;
+}
+
+/* ===== COMPUTADORA / TABLET ===== */
+@media (min-width: 700px) {
+  .perfil .perfil-contenido {
+    grid-template-columns: 320px 1fr;
+    gap: 32px;
+  }
+
+  .perfil .perfil-contenido .marco {
+    margin: 0;
+  }
+
+  .perfil .info-bloque {
+    height: 340px;
+  }
+
+  .perfil .info-lista li {
+    font-size: 0.95rem;
+  }
+}
