@@ -125,13 +125,13 @@
   background: var(--acento);
 }
 
-/* Paneles: solo se ve el activo */
+/* Paneles: solo se ve el activo (sin fondo) */
 .perfil .panel {
   display: none;
   min-height: 180px;
   margin-top: 16px;
   padding: 16px;
-  background: var(--fondo-tarjeta, #1a2133);
+  background: none;
   border-radius: 20px;
 }
 
