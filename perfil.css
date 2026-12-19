@@ -1,10 +1,11 @@
 /* ===== PÁGINA DE PERSONAJE (se carga después de style.css y manda sobre él) ===== */
 
-/* Tarjeta grande: sin borde. Imagen arriba en teléfono. */
+/* Tarjeta grande: sin borde y sin fondo. Imagen arriba en teléfono. */
 .perfil .perfil-contenido {
   display: grid;
   grid-template-columns: 1fr;
   gap: 24px;
+  background: none;
   border: none;
   outline: none;
   box-shadow: none;
