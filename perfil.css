@@ -76,6 +76,69 @@
   font-weight: 600;
 }
 
+/* ===== SELECTOR ACERCA / GALERÍA ===== */
+.perfil .pestanas {
+  display: flex;
+  gap: 6px;
+  margin-top: 24px;
+  padding: 6px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 2px solid var(--acento);
+  border-radius: 999px;
+}
+
+.perfil .pestana {
+  position: relative;
+  flex: 1;
+  padding: 12px 8px 14px;
+  background: none;
+  border: none;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--texto-suave, #9aa6bf);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.perfil .pestana:hover,
+.perfil .pestana:focus-visible {
+  color: var(--texto, #eef2fa);
+  outline: none;
+}
+
+.perfil .pestana.activa {
+  color: var(--acento);
+}
+
+/* Rayita de abajo en la pestaña activa */
+.perfil .pestana.activa::after {
+  content: "";
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  bottom: 6px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--acento);
+}
+
+/* Paneles: solo se ve el activo */
+.perfil .panel {
+  display: none;
+  min-height: 180px;
+  margin-top: 16px;
+  padding: 16px;
+  background: var(--fondo-tarjeta, #1a2133);
+  border-radius: 20px;
+}
+
+.perfil .panel.activa {
+  display: block;
+}
+
 /* ===== COMPUTADORA / TABLET ===== */
 @media (min-width: 700px) {
   .perfil .perfil-contenido {
@@ -93,5 +156,9 @@
 
   .perfil .info-lista li {
     font-size: 0.95rem;
+  }
+
+  .perfil .panel {
+    padding: 24px;
   }
 }
