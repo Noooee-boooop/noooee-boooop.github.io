@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Personaje 001 | HockeyVerse</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <link rel="stylesheet" href="perfil.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="perfil.css?v=4">
 </head>
 <body>
 
@@ -52,14 +52,28 @@
           </section>
 
         </div>
-
-        <h2>Descripción</h2>
-        <p>Escribí acá la descripción de tu personaje.</p>
       </div>
 
     </article>
+
+    <!-- ===== SELECTOR: ACERCA / GALERÍA ===== -->
+    <div class="pestanas" role="tablist">
+      <button class="pestana activa" type="button" role="tab" aria-selected="true" data-panel="panel-acerca">Acerca</button>
+      <button class="pestana" type="button" role="tab" aria-selected="false" data-panel="panel-galeria">Galería</button>
+    </div>
+
+    <!-- PANEL "ACERCA": poné acá lo que quieras -->
+    <section class="panel activa" id="panel-acerca">
+      <!-- (vacío por ahora) -->
+    </section>
+
+    <!-- PANEL "GALERÍA": poné acá lo que quieras -->
+    <section class="panel" id="panel-galeria">
+      <!-- (vacío por ahora) -->
+    </section>
+
   </main>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
