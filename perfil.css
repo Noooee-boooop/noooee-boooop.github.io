@@ -21,6 +21,115 @@
   margin-bottom: 16px;
 }
 
+/* ==========================================
+   PERFIL ALEKSI · MARCO COMIC REFINADO
+   ========================================== */
+
+.pb {
+  --c1: #4b5c78;
+  --c2: #adbacd;
+  --c3: #ccd2de;
+  --c4: #798cac;
+  --f1: #1f2533;
+  --f2: #171c27;
+
+  --nombre-tam: 28px;
+  --nombre-peso: 400;
+  --nombre-espacio: 0.24em;
+
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+
+  width: 300px;
+  max-width: 100%;
+  aspect-ratio: 3 / 4;
+  margin: 34px auto 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(160deg, var(--f1), var(--f2));
+  color: var(--c4);
+}
+
+.pb > * {
+  position: relative;
+  z-index: 1;
+}
+
+.pb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+}
+
+/* El "+" solo se ve mientras no hay imagen */
+.pb .mas {
+  display: none;
+  font-size: 64px;
+  font-weight: 200;
+  line-height: 1;
+  opacity: 0.6;
+}
+
+.pb.pb-vacio img {
+  display: none;
+}
+
+.pb.pb-vacio .mas {
+  display: block;
+}
+
+.pb-comic {
+  border: 2px solid var(--c3);
+  border-radius: 3px;
+  box-shadow: 8px 8px 0 var(--c1);
+}
+
+.pb-comic::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  z-index: 2;
+  pointer-events: none;
+
+  border: 1px solid rgba(204, 210, 222, 0.3);
+  border-radius: 1px;
+  background: linear-gradient(
+    180deg,
+    rgba(23, 28, 39, 0.6),
+    transparent 40%
+  );
+}
+
+.pb-comic::before {
+  content: attr(data-nombre);
+  position: absolute;
+  top: 22px;
+  left: 26px;
+  right: 26px;
+  z-index: 3;
+  pointer-events: none;
+
+  background: linear-gradient(180deg, var(--c3), var(--c4));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  filter: drop-shadow(2px 2px 0 var(--c1));
+
+  font-family: "Helvetica Neue", Inter, "Segoe UI", system-ui, sans-serif;
+  font-size: var(--nombre-tam);
+  font-weight: var(--nombre-peso);
+  line-height: 1.3;
+  letter-spacing: var(--nombre-espacio);
+  text-transform: uppercase;
+}
+
 /* ===== LOS DOS CUADROS, SIEMPRE UNO AL LADO DEL OTRO ===== */
 .perfil .info-columnas {
   display: grid;
