@@ -11,6 +11,19 @@ document.querySelectorAll(".marco img, .marco-banner img").forEach(function (img
   }
 });
 
+// Lo mismo para el marco comic del perfil (muestra el "+").
+document.querySelectorAll(".pb img").forEach(function (img) {
+  function marcarVacio() {
+    img.parentElement.classList.add("pb-vacio");
+  }
+
+  if (img.complete && img.naturalWidth === 0) {
+    marcarVacio();
+  } else {
+    img.addEventListener("error", marcarVacio);
+  }
+});
+
 // Selector Acerca / Galería de las páginas de personaje.
 document.querySelectorAll(".pestana").forEach(function (boton) {
   boton.addEventListener("click", function () {
