@@ -138,14 +138,14 @@
   margin-bottom: 20px;
 }
 
-/* Cada cuadro: alto fijo + scroll interno.
+/* Cada cuadro: alto fijo + scroll interno, SIN fondo.
    Para hacerlos más altos o bajos, cambiá "height". */
 .perfil .info-bloque {
   display: flex;
   flex-direction: column;
   height: 280px;
   min-width: 0;
-  background: rgba(255, 255, 255, 0.05);
+  background: none !important;
   border-radius: 12px;
   overflow: hidden;
 }
@@ -155,7 +155,7 @@
   margin: 0;
   padding: 10px 12px;
   font-size: 0.95rem;
-  background: rgba(255, 255, 255, 0.06);
+  background: none !important;
 }
 
 /* Zona que se desliza */
