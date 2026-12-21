@@ -45,10 +45,10 @@ body {
   padding: 24px 16px 48px;
 }
 
-/* ===== CAJA DE CADA LIGA ===== */
+/* ===== CAJA DE CADA LIGA (sin fondo ni borde) ===== */
 .liga {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: none;
+  border: none;
   border-radius: 20px;
   padding: 16px;
 }
