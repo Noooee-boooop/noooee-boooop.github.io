@@ -58,13 +58,13 @@ body {
   margin-bottom: 12px;
 }
 
-/* ===== BANNER DE LA LIGA ===== */
+/* ===== BANNER DE LA LIGA (sin fondo detrás) ===== */
 .banner-liga {
   display: block;
   text-decoration: none;
   border-radius: 16px;
   padding: 6px;
-  background: var(--fondo-tarjeta);
+  background: none;
   border: 2px solid transparent;
   margin-bottom: 20px;
   transition: transform 0.25s ease, border-color 0.25s ease;
@@ -94,24 +94,23 @@ body {
   max-width: 240px;
 }
 
-/* ===== TARJETA DE PERSONAJE ===== */
+/* ===== TARJETA DE PERSONAJE (sin fondo detrás) ===== */
 .tarjeta {
   display: block;
   width: 100%;
   text-decoration: none;
   border-radius: 14px;
   padding: 5px;
-  background: var(--fondo-tarjeta);
+  background: none;
   border: 2px solid transparent;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: none;
+  transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .tarjeta:hover,
 .tarjeta:focus-visible {
   transform: translateY(-6px);
   border-color: var(--acento);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
   outline: none;
 }
 
