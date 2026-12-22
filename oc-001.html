@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Personaje 001 | HockeyVerse</title>
-  <link rel="stylesheet" href="style.css?v=7">
-  <link rel="stylesheet" href="perfil.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
+  <link rel="stylesheet" href="perfil.css?v=8">
 </head>
 <body>
 
@@ -26,10 +26,10 @@
 
     </article>
 
-    <!-- ===== SELECTOR: ACERCA / GALERÍA ===== -->
-    <div class="pestanas" role="tablist">
-      <button class="pestana activa" type="button" role="tab" aria-selected="true" data-panel="panel-acerca">Acerca</button>
-      <button class="pestana" type="button" role="tab" aria-selected="false" data-panel="panel-galeria">Galería</button>
+    <!-- ===== BARRA: ACERCA / GALERÍA (la pestaña activa lleva la clase "on") ===== -->
+    <div class="nv" role="tablist">
+      <button type="button" role="tab" class="on" aria-selected="true" data-panel="panel-acerca">Acerca</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="panel-galeria">Galería</button>
     </div>
 
     <!-- PANEL "ACERCA" -->
@@ -76,6 +76,6 @@
 
   </main>
 
-  <script src="script.js?v=7"></script>
+  <script src="script.js?v=8"></script>
 </body>
 </html>
