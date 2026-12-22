@@ -24,18 +24,18 @@ document.querySelectorAll(".pb img").forEach(function (img) {
   }
 });
 
-// Selector Acerca / Galería de las páginas de personaje.
-document.querySelectorAll(".pestana").forEach(function (boton) {
+// Barra Acerca / Galería de las páginas de personaje (pestaña activa = clase "on").
+document.querySelectorAll(".nv button").forEach(function (boton) {
   boton.addEventListener("click", function () {
-    document.querySelectorAll(".pestana").forEach(function (b) {
-      b.classList.remove("activa");
+    document.querySelectorAll(".nv button").forEach(function (b) {
+      b.classList.remove("on");
       b.setAttribute("aria-selected", "false");
     });
     document.querySelectorAll(".panel").forEach(function (p) {
       p.classList.remove("activa");
     });
 
-    boton.classList.add("activa");
+    boton.classList.add("on");
     boton.setAttribute("aria-selected", "true");
     document.getElementById(boton.dataset.panel).classList.add("activa");
   });
@@ -76,7 +76,6 @@ document.querySelectorAll(".pestana").forEach(function (boton) {
     "html[data-tema='light'] .info-bloque{background:rgba(0,0,0,.05);}" +
     "html[data-tema='light'] .info-bloque h2{background:rgba(0,0,0,.06);}" +
     "html[data-tema='light'] .datos div{background:rgba(0,0,0,.05);}" +
-    "html[data-tema='light'] .pestanas{background:rgba(0,0,0,.05);}" +
     "html[data-tema='light'] .sin-imagen{background:linear-gradient(160deg,rgba(0,0,0,.06),rgba(0,0,0,.02));}";
   document.head.appendChild(estilo);
 
