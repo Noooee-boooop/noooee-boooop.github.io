@@ -130,6 +130,77 @@
   text-transform: uppercase;
 }
 
+/* ==========================================
+   BARRA ACERCA / GALERÍA · ESTILO COMIC
+   ========================================== */
+
+.nv {
+  --ac: #ccd2de;
+  --tx: #798cac;
+  --bg: #171c27;
+
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: flex;
+  /* 24px menos para que la sombra no se salga de la pantalla en el móvil */
+  width: calc(100% - 24px);
+  max-width: 420px;
+  margin: 30px auto 56px;
+
+  background: var(--bg);
+  color: var(--tx);
+  font: 700 14px/1 "Helvetica Neue", Inter, "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+
+  border: 2px solid #798cac;
+  border-radius: 3px;
+  box-shadow:
+    8px 8px 0 #4b5c78,
+    16px 16px 0 rgba(75, 92, 120, 0.45),
+    24px 24px 0 rgba(75, 92, 120, 0.2);
+}
+
+.nv *,
+.nv::before,
+.nv::after {
+  box-sizing: border-box;
+}
+
+/* Los botones se ven igual que tus "span" */
+.nv button {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  text-align: center;
+  padding: 18px 12px;
+  cursor: pointer;
+  transition: color 0.25s, background 0.25s;
+
+  appearance: none;
+  -webkit-appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: inherit;
+}
+
+.nv button:focus-visible {
+  outline: 2px solid var(--ac);
+  outline-offset: -4px;
+}
+
+.nv button.on {
+  color: var(--ac);
+  background: #1f2533;
+  text-shadow: 2px 2px 0 #4b5c78;
+}
+
 /* ===== LOS DOS CUADROS, SIEMPRE UNO AL LADO DEL OTRO ===== */
 .perfil .info-columnas {
   display: grid;
@@ -184,55 +255,6 @@
 .perfil .info-lista strong {
   color: var(--texto, #eef2fa);
   font-weight: 600;
-}
-
-/* ===== SELECTOR ACERCA / GALERÍA ===== */
-.perfil .pestanas {
-  display: flex;
-  gap: 6px;
-  margin-top: 24px;
-  padding: 6px;
-  background: rgba(0, 0, 0, 0.35);
-  border: 2px solid var(--acento);
-  border-radius: 999px;
-}
-
-.perfil .pestana {
-  position: relative;
-  flex: 1;
-  padding: 12px 8px 14px;
-  background: none;
-  border: none;
-  border-radius: 999px;
-  font: inherit;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--texto-suave, #9aa6bf);
-  cursor: pointer;
-  transition: color 0.2s ease;
-}
-
-.perfil .pestana:hover,
-.perfil .pestana:focus-visible {
-  color: var(--texto, #eef2fa);
-  outline: none;
-}
-
-.perfil .pestana.activa {
-  color: var(--acento);
-}
-
-/* Rayita de abajo en la pestaña activa */
-.perfil .pestana.activa::after {
-  content: "";
-  position: absolute;
-  left: 25%;
-  right: 25%;
-  bottom: 6px;
-  height: 3px;
-  border-radius: 3px;
-  background: var(--acento);
 }
 
 /* Paneles: solo se ve el activo (sin fondo) */
